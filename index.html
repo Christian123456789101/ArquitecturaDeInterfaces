@@ -1,0 +1,484 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="PATITAS FELICES: refugio autogestionado que rescata, rehabilita y da en adopción responsable a perritos y gatitos en situación de calle.">
+    <title>PATITAS FELICES - Refugio de Animales</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="layout-principal">
+
+        <header class="header-principal">
+            <h1 class="header-principal__logo"><a href="#inicio">PATITAS FELICES</a></h1>
+
+            <nav class="nav-principal" aria-label="Principal">
+                <ul class="nav-principal__lista">
+                    <li><a href="#quienes-somos">Quiénes somos</a></li>
+                    <li><a href="#adopta">Adopta</a></li>
+                    <li><a href="#colaborar">Cómo colaborar</a></li>
+                    <li><a href="#contacto">Postulación</a></li>
+                </ul>
+            </nav>
+
+            <a href="#colaborar" class="btn btn--primario">Colabora</a>
+        </header>
+
+        <main class="contenido-principal" id="inicio">
+
+            <section class="hero-inicio" aria-labelledby="titulo-hero">
+                <h2 id="titulo-hero">Un hogar cambia sus vidas</h2>
+                <p>Rescatamos, rehabilitamos y buscamos familias responsables para perritos y gatitos.</p>
+                <a href="#adopta" class="btn btn--primario">Ver animales en adopción</a>
+            </section>
+
+            <section class="seccion-nosotros" id="quienes-somos" aria-labelledby="titulo-nosotros">
+                <h2 id="titulo-nosotros">Quiénes somos</h2>
+                <p>Somos una agrupación autogestionada dedicada al rescate, la rehabilitación y la adopción responsable de animales en situación de calle. Tenemos refugio y colaboramos con otros perfiles de la comunidad.</p>
+                <p>Nuestra misión es dar visibilidad a los animales que esperan un hogar y reunir los recursos necesarios para cuidarlos.</p>
+            </section>
+
+            <section class="seccion-animales" id="adopta" aria-labelledby="titulo-animales">
+                <h2 id="titulo-animales">Conoce a nuestros rescatados</h2>
+
+                <form class="filtros" aria-label="Filtros de animales">
+                    <fieldset class="filtros__grupo">
+                        <legend>Especie</legend>
+                        <div class="filtros__opciones">
+                            <div class="filtro"><input type="radio" name="especie" id="f-todos" checked><label for="f-todos">Todos</label></div>
+                            <div class="filtro"><input type="radio" name="especie" id="f-perro"><label for="f-perro">Perros</label></div>
+                            <div class="filtro"><input type="radio" name="especie" id="f-gato"><label for="f-gato">Gatos</label></div>
+                        </div>
+                    </fieldset>
+
+                    <fieldset class="filtros__grupo">
+                        <legend>Etiquetas</legend>
+                        <div class="filtros__opciones">
+                            <div class="filtro"><input type="checkbox" name="etiqueta" id="f-urgente"><label for="f-urgente">Urgente</label></div>
+                            <div class="filtro"><input type="checkbox" name="etiqueta" id="f-vacunado"><label for="f-vacunado">Vacunado</label></div>
+                            <div class="filtro"><input type="checkbox" name="etiqueta" id="f-adoptado"><label for="f-adoptado">Adoptado</label></div>
+                        </div>
+                    </fieldset>
+
+                    <button type="reset" class="btn btn--secundario">Limpiar filtros</button>
+                </form>
+
+                <ul class="grilla grilla-animales">
+                    <li class="grilla__item" data-especie="perro" data-etiquetas="vacunado">
+                        <article class="tarjeta tarjeta--animal">
+                            <img src="./imgs/ImagenEjemplo.jfif" alt="Foto de Pipo" loading="lazy">
+                            <div class="tarjeta__cuerpo">
+                                <h3>Pipo</h3>
+                                <ul class="etiquetas">
+                                    <li class="etiqueta etiqueta--vacunado">Vacunado</li>
+                                </ul>
+                                <p>Mestizo, 2 años. Muy activo y cariñoso.</p>
+                                <button type="button" class="btn btn--primario" popovertarget="ficha-pipo">Conoceme</button>
+                            </div>
+                        </article>
+
+                        <div class="modal" id="ficha-pipo" popover role="dialog" aria-labelledby="ficha-pipo-titulo">
+                            <button type="button" class="modal__cerrar" popovertarget="ficha-pipo" popovertargetaction="hide" aria-label="Cerrar ficha de Pipo" autofocus>&times;</button>
+                            <div class="modal__contenido">
+                                <img src="./imgs/ImagenEjemplo.jfif" alt="Foto de Pipo" loading="lazy">
+                                <div class="modal__cuerpo">
+                                    <h3 id="ficha-pipo-titulo">Pipo</h3>
+                                    <ul class="etiquetas">
+                                        <li class="etiqueta etiqueta--vacunado">Vacunado</li>
+                                    </ul>
+                                    <dl class="datos">
+                                        <div><dt>Especie</dt><dd>Perro</dd></div>
+                                        <div><dt>Edad</dt><dd>2 años</dd></div>
+                                        <div><dt>Sexo</dt><dd>Macho</dd></div>
+                                        <div><dt>Tamaño</dt><dd>Mediano</dd></div>
+                                    </dl>
+                                    <p>Pipo es puro movimiento: le encanta correr, jugar con la pelota y pedir mimos. Necesita una familia que lo saque a pasear todos los días. Tiene las vacunas al día.</p>
+                                    <a href="#contacto" class="btn btn--primario modal__cta" data-animal="Pipo">Quiero adoptar a Pipo</a>
+                                </div>
+                            </div>
+                        </div>
+                    </li>
+
+                    <li class="grilla__item" data-especie="perro" data-etiquetas="urgente vacunado">
+                        <article class="tarjeta tarjeta--animal">
+                            <img src="./imgs/ImagenEjemplo.jfif" alt="Foto de Luna" loading="lazy">
+                            <div class="tarjeta__cuerpo">
+                                <h3>Luna</h3>
+                                <ul class="etiquetas">
+                                    <li class="etiqueta etiqueta--urgente">Urgente</li>
+                                    <li class="etiqueta etiqueta--vacunado">Vacunado</li>
+                                </ul>
+                                <p>Cachorra, 6 meses. Tranquila y juguetona.</p>
+                                <button type="button" class="btn btn--primario" popovertarget="ficha-luna">Conoceme</button>
+                            </div>
+                        </article>
+
+                        <div class="modal" id="ficha-luna" popover role="dialog" aria-labelledby="ficha-luna-titulo">
+                            <button type="button" class="modal__cerrar" popovertarget="ficha-luna" popovertargetaction="hide" aria-label="Cerrar ficha de Luna" autofocus>&times;</button>
+                            <div class="modal__contenido">
+                                <img src="./imgs/ImagenEjemplo.jfif" alt="Foto de Luna" loading="lazy">
+                                <div class="modal__cuerpo">
+                                    <h3 id="ficha-luna-titulo">Luna</h3>
+                                    <ul class="etiquetas">
+                                        <li class="etiqueta etiqueta--urgente">Urgente</li>
+                                        <li class="etiqueta etiqueta--vacunado">Vacunado</li>
+                                    </ul>
+                                    <dl class="datos">
+                                        <div><dt>Especie</dt><dd>Perro</dd></div>
+                                        <div><dt>Edad</dt><dd>6 meses</dd></div>
+                                        <div><dt>Sexo</dt><dd>Hembra</dd></div>
+                                        <div><dt>Tamaño</dt><dd>Pequeña</dd></div>
+                                    </dl>
+                                    <p>Luna es una cachorra tranquila que se divierte con cualquier juguete. Está creciendo y necesita un hogar cuanto antes. Tiene las vacunas al día.</p>
+                                    <a href="#contacto" class="btn btn--primario modal__cta" data-animal="Luna">Quiero adoptar a Luna</a>
+                                </div>
+                            </div>
+                        </div>
+                    </li>
+
+                    <li class="grilla__item" data-especie="perro" data-etiquetas="vacunado">
+                        <article class="tarjeta tarjeta--animal">
+                            <img src="./imgs/ImagenEjemplo.jfif" alt="Foto de Bruno" loading="lazy">
+                            <div class="tarjeta__cuerpo">
+                                <h3>Bruno</h3>
+                                <ul class="etiquetas">
+                                    <li class="etiqueta etiqueta--vacunado">Vacunado</li>
+                                </ul>
+                                <p>Adulto, 4 años. Ideal para compañía.</p>
+                                <button type="button" class="btn btn--primario" popovertarget="ficha-bruno">Conoceme</button>
+                            </div>
+                        </article>
+
+                        <div class="modal" id="ficha-bruno" popover role="dialog" aria-labelledby="ficha-bruno-titulo">
+                            <button type="button" class="modal__cerrar" popovertarget="ficha-bruno" popovertargetaction="hide" aria-label="Cerrar ficha de Bruno" autofocus>&times;</button>
+                            <div class="modal__contenido">
+                                <img src="./imgs/ImagenEjemplo.jfif" alt="Foto de Bruno" loading="lazy">
+                                <div class="modal__cuerpo">
+                                    <h3 id="ficha-bruno-titulo">Bruno</h3>
+                                    <ul class="etiquetas">
+                                        <li class="etiqueta etiqueta--vacunado">Vacunado</li>
+                                    </ul>
+                                    <dl class="datos">
+                                        <div><dt>Especie</dt><dd>Perro</dd></div>
+                                        <div><dt>Edad</dt><dd>4 años</dd></div>
+                                        <div><dt>Sexo</dt><dd>Macho</dd></div>
+                                        <div><dt>Tamaño</dt><dd>Grande</dd></div>
+                                    </dl>
+                                    <p>Bruno es un perro grandote y de carácter calmo. Le gusta acompañar y es ideal para quien busca un compañero para la casa. Tiene las vacunas al día.</p>
+                                    <a href="#contacto" class="btn btn--primario modal__cta" data-animal="Bruno">Quiero adoptar a Bruno</a>
+                                </div>
+                            </div>
+                        </div>
+                    </li>
+
+                    <li class="grilla__item" data-especie="gato" data-etiquetas="urgente">
+                        <article class="tarjeta tarjeta--animal">
+                            <img src="./imgs/ImagenEjemplo.jfif" alt="Foto de Mishi" loading="lazy">
+                            <div class="tarjeta__cuerpo">
+                                <h3>Mishi</h3>
+                                <ul class="etiquetas">
+                                    <li class="etiqueta etiqueta--urgente">Urgente</li>
+                                </ul>
+                                <p>Gata adulta, 3 años. Independiente y muy dulce.</p>
+                                <button type="button" class="btn btn--primario" popovertarget="ficha-mishi">Conoceme</button>
+                            </div>
+                        </article>
+
+                        <div class="modal" id="ficha-mishi" popover role="dialog" aria-labelledby="ficha-mishi-titulo">
+                            <button type="button" class="modal__cerrar" popovertarget="ficha-mishi" popovertargetaction="hide" aria-label="Cerrar ficha de Mishi" autofocus>&times;</button>
+                            <div class="modal__contenido">
+                                <img src="./imgs/ImagenEjemplo.jfif" alt="Foto de Mishi" loading="lazy">
+                                <div class="modal__cuerpo">
+                                    <h3 id="ficha-mishi-titulo">Mishi</h3>
+                                    <ul class="etiquetas">
+                                        <li class="etiqueta etiqueta--urgente">Urgente</li>
+                                    </ul>
+                                    <dl class="datos">
+                                        <div><dt>Especie</dt><dd>Gato</dd></div>
+                                        <div><dt>Edad</dt><dd>3 años</dd></div>
+                                        <div><dt>Sexo</dt><dd>Hembra</dd></div>
+                                        <div><dt>Tamaño</dt><dd>Pequeña</dd></div>
+                                    </dl>
+                                    <p>Mishi es independiente, pero cuando agarra confianza se vuelve muy mimosa. Necesita un hogar o tránsito cuanto antes.</p>
+                                    <a href="#contacto" class="btn btn--primario modal__cta" data-animal="Mishi">Quiero adoptar a Mishi</a>
+                                </div>
+                            </div>
+                        </div>
+                    </li>
+
+                    <li class="grilla__item" data-especie="gato" data-etiquetas="vacunado">
+                        <article class="tarjeta tarjeta--animal">
+                            <img src="./imgs/ImagenEjemplo.jfif" alt="Foto de Tomás" loading="lazy">
+                            <div class="tarjeta__cuerpo">
+                                <h3>Tomás</h3>
+                                <ul class="etiquetas">
+                                    <li class="etiqueta etiqueta--vacunado">Vacunado</li>
+                                </ul>
+                                <p>Gato joven, 8 meses. Curioso y travieso.</p>
+                                <button type="button" class="btn btn--primario" popovertarget="ficha-tomas">Conoceme</button>
+                            </div>
+                        </article>
+
+                        <div class="modal" id="ficha-tomas" popover role="dialog" aria-labelledby="ficha-tomas-titulo">
+                            <button type="button" class="modal__cerrar" popovertarget="ficha-tomas" popovertargetaction="hide" aria-label="Cerrar ficha de Tomás" autofocus>&times;</button>
+                            <div class="modal__contenido">
+                                <img src="./imgs/ImagenEjemplo.jfif" alt="Foto de Tomás" loading="lazy">
+                                <div class="modal__cuerpo">
+                                    <h3 id="ficha-tomas-titulo">Tomás</h3>
+                                    <ul class="etiquetas">
+                                        <li class="etiqueta etiqueta--vacunado">Vacunado</li>
+                                    </ul>
+                                    <dl class="datos">
+                                        <div><dt>Especie</dt><dd>Gato</dd></div>
+                                        <div><dt>Edad</dt><dd>8 meses</dd></div>
+                                        <div><dt>Sexo</dt><dd>Macho</dd></div>
+                                        <div><dt>Tamaño</dt><dd>Pequeño</dd></div>
+                                    </dl>
+                                    <p>Tomás explora cada rincón y se pasa el día jugando. Va a ser feliz en un hogar con espacio para trepar y correr. Tiene las vacunas al día.</p>
+                                    <a href="#contacto" class="btn btn--primario modal__cta" data-animal="Tomás">Quiero adoptar a Tomás</a>
+                                </div>
+                            </div>
+                        </div>
+                    </li>
+
+                    <li class="grilla__item" data-especie="perro" data-etiquetas="adoptado">
+                        <article class="tarjeta tarjeta--animal tarjeta--adoptada">
+                            <img src="./imgs/ImagenEjemplo.jfif" alt="Foto de Canela" loading="lazy">
+                            <div class="tarjeta__cuerpo">
+                                <h3>Canela</h3>
+                                <ul class="etiquetas">
+                                    <li class="etiqueta etiqueta--adoptado">Adoptado</li>
+                                </ul>
+                                <p>Perra adulta, 5 años. Dócil y paciente.</p>
+                                <button type="button" class="btn btn--primario" popovertarget="ficha-canela">Conoceme</button>
+                            </div>
+                        </article>
+
+                        <div class="modal" id="ficha-canela" popover role="dialog" aria-labelledby="ficha-canela-titulo">
+                            <button type="button" class="modal__cerrar" popovertarget="ficha-canela" popovertargetaction="hide" aria-label="Cerrar ficha de Canela" autofocus>&times;</button>
+                            <div class="modal__contenido">
+                                <img src="./imgs/ImagenEjemplo.jfif" alt="Foto de Canela" loading="lazy">
+                                <div class="modal__cuerpo">
+                                    <h3 id="ficha-canela-titulo">Canela</h3>
+                                    <ul class="etiquetas">
+                                        <li class="etiqueta etiqueta--adoptado">Adoptado</li>
+                                    </ul>
+                                    <dl class="datos">
+                                        <div><dt>Especie</dt><dd>Perro</dd></div>
+                                        <div><dt>Edad</dt><dd>5 años</dd></div>
+                                        <div><dt>Sexo</dt><dd>Hembra</dd></div>
+                                        <div><dt>Tamaño</dt><dd>Mediana</dd></div>
+                                    </dl>
+                                    <p>Canela es dócil y paciente, y se lleva bien con personas de todas las edades.</p>
+                                    <p class="modal__aviso">¡Canela ya encontró familia! Mirá a los demás rescatados que siguen esperando un hogar.</p>
+                                </div>
+                            </div>
+                        </div>
+                    </li>
+
+                    <li class="grilla__item" data-especie="gato" data-etiquetas="urgente vacunado">
+                        <article class="tarjeta tarjeta--animal">
+                            <img src="./imgs/ImagenEjemplo.jfif" alt="Foto de Nube" loading="lazy">
+                            <div class="tarjeta__cuerpo">
+                                <h3>Nube</h3>
+                                <ul class="etiquetas">
+                                    <li class="etiqueta etiqueta--urgente">Urgente</li>
+                                    <li class="etiqueta etiqueta--vacunado">Vacunado</li>
+                                </ul>
+                                <p>Gatita, 4 meses. Juguetona y sociable.</p>
+                                <button type="button" class="btn btn--primario" popovertarget="ficha-nube">Conoceme</button>
+                            </div>
+                        </article>
+
+                        <div class="modal" id="ficha-nube" popover role="dialog" aria-labelledby="ficha-nube-titulo">
+                            <button type="button" class="modal__cerrar" popovertarget="ficha-nube" popovertargetaction="hide" aria-label="Cerrar ficha de Nube" autofocus>&times;</button>
+                            <div class="modal__contenido">
+                                <img src="./imgs/ImagenEjemplo.jfif" alt="Foto de Nube" loading="lazy">
+                                <div class="modal__cuerpo">
+                                    <h3 id="ficha-nube-titulo">Nube</h3>
+                                    <ul class="etiquetas">
+                                        <li class="etiqueta etiqueta--urgente">Urgente</li>
+                                        <li class="etiqueta etiqueta--vacunado">Vacunado</li>
+                                    </ul>
+                                    <dl class="datos">
+                                        <div><dt>Especie</dt><dd>Gato</dd></div>
+                                        <div><dt>Edad</dt><dd>4 meses</dd></div>
+                                        <div><dt>Sexo</dt><dd>Hembra</dd></div>
+                                        <div><dt>Tamaño</dt><dd>Pequeña</dd></div>
+                                    </dl>
+                                    <p>Nube es una gatita sociable que ronronea con cualquier caricia. Necesita un hogar o tránsito cuanto antes. Tiene las vacunas al día.</p>
+                                    <a href="#contacto" class="btn btn--primario modal__cta" data-animal="Nube">Quiero adoptar a Nube</a>
+                                </div>
+                            </div>
+                        </div>
+                    </li>
+
+                    <li class="grilla__item" data-especie="perro" data-etiquetas="urgente">
+                        <article class="tarjeta tarjeta--animal">
+                            <img src="./imgs/ImagenEjemplo.jfif" alt="Foto de Rocco" loading="lazy">
+                            <div class="tarjeta__cuerpo">
+                                <h3>Rocco</h3>
+                                <ul class="etiquetas">
+                                    <li class="etiqueta etiqueta--urgente">Urgente</li>
+                                </ul>
+                                <p>Perro grande, 3 años. Enérgico y protector.</p>
+                                <button type="button" class="btn btn--primario" popovertarget="ficha-rocco">Conoceme</button>
+                            </div>
+                        </article>
+
+                        <!-- Ficha individual (ventana modal) -->
+                        <div class="modal" id="ficha-rocco" popover role="dialog" aria-labelledby="ficha-rocco-titulo">
+                            <button type="button" class="modal__cerrar" popovertarget="ficha-rocco" popovertargetaction="hide" aria-label="Cerrar ficha de Rocco" autofocus>&times;</button>
+                            <div class="modal__contenido">
+                                <img src="./imgs/ImagenEjemplo.jfif" alt="Foto de Rocco" loading="lazy">
+                                <div class="modal__cuerpo">
+                                    <h3 id="ficha-rocco-titulo">Rocco</h3>
+                                    <ul class="etiquetas">
+                                        <li class="etiqueta etiqueta--urgente">Urgente</li>
+                                    </ul>
+                                    <dl class="datos">
+                                        <div><dt>Especie</dt><dd>Perro</dd></div>
+                                        <div><dt>Edad</dt><dd>3 años</dd></div>
+                                        <div><dt>Sexo</dt><dd>Macho</dd></div>
+                                        <div><dt>Tamaño</dt><dd>Grande</dd></div>
+                                    </dl>
+                                    <p>Rocco tiene mucha energía y un gran corazón. Busca una familia con espacio y tiempo para salir a caminar. Necesita un hogar cuanto antes.</p>
+                                    <a href="#contacto" class="btn btn--primario modal__cta" data-animal="Rocco">Quiero adoptar a Rocco</a>
+                                </div>
+                            </div>
+                        </div>
+                    </li>
+
+                    <li class="grilla__item" data-especie="gato" data-etiquetas="adoptado">
+                        <article class="tarjeta tarjeta--animal tarjeta--adoptada">
+                            <img src="./imgs/ImagenEjemplo.jfif" alt="Foto de Simón" loading="lazy">
+                            <div class="tarjeta__cuerpo">
+                                <h3>Simón</h3>
+                                <ul class="etiquetas">
+                                    <li class="etiqueta etiqueta--adoptado">Adoptado</li>
+                                </ul>
+                                <p>Gato adulto, 6 años. Tranquilo y cariñoso.</p>
+                                <button type="button" class="btn btn--primario" popovertarget="ficha-simon">Conoceme</button>
+                            </div>
+                        </article>
+
+                        <!-- Ficha individual (ventana modal) -->
+                        <div class="modal" id="ficha-simon" popover role="dialog" aria-labelledby="ficha-simon-titulo">
+                            <button type="button" class="modal__cerrar" popovertarget="ficha-simon" popovertargetaction="hide" aria-label="Cerrar ficha de Simón" autofocus>&times;</button>
+                            <div class="modal__contenido">
+                                <img src="./imgs/ImagenEjemplo.jfif" alt="Foto de Simón" loading="lazy">
+                                <div class="modal__cuerpo">
+                                    <h3 id="ficha-simon-titulo">Simón</h3>
+                                    <ul class="etiquetas">
+                                        <li class="etiqueta etiqueta--adoptado">Adoptado</li>
+                                    </ul>
+                                    <dl class="datos">
+                                        <div><dt>Especie</dt><dd>Gato</dd></div>
+                                        <div><dt>Edad</dt><dd>6 años</dd></div>
+                                        <div><dt>Sexo</dt><dd>Macho</dd></div>
+                                        <div><dt>Tamaño</dt><dd>Mediano</dd></div>
+                                    </dl>
+                                    <p>Simón es un gato tranquilo al que le encanta dormir al sol y recibir caricias.</p>
+                                    <p class="modal__aviso">¡Simón ya encontró familia! Mirá a los demás rescatados que siguen esperando un hogar.</p>
+                                </div>
+                            </div>
+                        </div>
+                    </li>
+                </ul>
+            </section>
+
+            <section class="seccion-colaborar" id="colaborar" aria-labelledby="titulo-colaborar">
+                <h2 id="titulo-colaborar">Colabora con nosotros</h2>
+                <p>Tu ayuda es fundamental para seguir rescatando y cuidando a nuestros amigos peludos. Puedes colaborar de varias maneras:</p>
+
+                <div class="colaborar__contenido">
+                    <ul class="lista-colaborar">
+    <li class="item-lista">
+        <img src="./imgs/pawsIcon.png" alt="" class="icon" width="32" height="32">
+        <span>Donaciones económicas</span>
+    </li>
+    <li class="item-lista">
+        <img src="./imgs/homeIcon.png" alt="" class="icon" width="32" height="32">
+        <span>Voluntariado y tránsito en nuestro refugio</span>
+    </li>
+    <li class="item-lista">
+        <img src="./imgs/megaphoneIcon.png" alt="" class="icon" width="32" height="32">
+        <span>Difusión de nuestros animales en adopción</span>
+    </li>
+</ul>
+
+                    <aside class="caja-donacion" aria-labelledby="titulo-donacion">
+                        <h3 id="titulo-donacion">Donación rápida</h3>
+                        <p>Transferí al alias:</p>
+                        <p class="caja-donacion__alias">Rescatando.vidas1</p>
+                        <p>Montos sugeridos:</p>
+                        <ul class="montos">
+                            <li>$2.000</li>
+                            <li>$5.000</li>
+                            <li>$10.000</li>
+                            <li>$20.000</li>
+                        </ul>
+                        <a href="https://www.instagram.com/rescatando.vidascallejeras/" class="btn btn--primario" target="_blank" rel="noopener">Escribinos por Instagram</a>
+                    </aside>
+                </div>
+            </section>
+
+            <section class="seccion-formulario" id="contacto" aria-labelledby="titulo-formulario">
+                <h2 id="titulo-formulario">Formulario de Adopción</h2>
+
+                <form class="formulario formulario--contacto" action="#" method="post">
+                    <div class="campo">
+                        <label for="nombre">Nombre completo:</label>
+                        <input type="text" id="nombre" name="nombre" class="input input--campo" autocomplete="name" required>
+                    </div>
+
+                    <div class="campo">
+                        <label for="email">Correo electrónico:</label>
+                        <input type="email" id="email" name="email" class="input input--campo" autocomplete="email" required>
+                    </div>
+
+                    <div class="campo">
+                        <label for="tipo">Quiero postularme para:</label>
+                        <select id="tipo" name="tipo" class="input input--campo" required>
+                            <option value="">Elegí una opción</option>
+                            <option value="adopcion">Adopción</option>
+                            <option value="transito">Tránsito</option>
+                        </select>
+                    </div>
+
+                    <div class="campo">
+                        <label for="animal">¿Qué animal te interesa adoptar?:</label>
+                        <input type="text" id="animal" name="animal" class="input input--campo">
+                    </div>
+
+                    <button type="submit" class="btn btn--primario">Enviar postulación</button>
+                </form>
+            </section>
+
+        </main>
+
+        <footer class="footer-sitio">
+            <nav aria-label="Enlaces del sitio">
+                <ul class="footer-sitio__lista">
+                    <li><a href="https://www.instagram.com/rescatando.vidascallejeras/" target="_blank" rel="noopener">Instagram</a></li>
+                    <li><a href="#inicio">Volver arriba</a></li>
+                </ul>
+            </nav>
+            <p>&copy; 2026 PATITAS FELICES. Todos los derechos reservados.</p>
+        </footer>
+
+    </div>
+
+    <script>
+        document.querySelectorAll('.modal__cta').forEach(function (enlace) {
+            enlace.addEventListener('click', function () {
+                enlace.closest('[popover]').hidePopover();
+                document.getElementById('animal').value = enlace.dataset.animal;
+            });
+        });
+    </script>
+
+</body>
+</html>
